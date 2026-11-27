@@ -165,10 +165,6 @@ docker stop dropout-app
 - Monitor model performance over time.
 - Explore additional approaches to support early student intervention.
 
-## 👩‍💻 Author
 
-Developed as an Applied Machine Learning final project.
-
----
 
 **Note:** This project is an educational prototype intended to demonstrate data preparation, feature engineering, model development, evaluation, experiment tracking, and application deployment.
