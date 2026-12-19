@@ -1,11 +1,12 @@
-cat > .github/workflows/tests.yml <<'EOF'
 name: Test and Build Docker Image
 
-on:
+"on":
   push:
-    branches: [main]
+    branches:
+      - main
   pull_request:
-    branches: [main]
+    branches:
+      - main
 
 permissions:
   contents: read
@@ -49,4 +50,4 @@ jobs:
           context: .
           push: true
           tags: sarikashres/student-dropout-checker:latest
-EOF
+
